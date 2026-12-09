@@ -1,52 +1,141 @@
+@import url('https://googleapis.com'); /*IMPORTANDO FONTES*/
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
+  /*principais*/
+  --primary: #15803D;
+  --primary-container: #DCFCE7;
+  --secondary: #B5471F;
+  --secondary-container: #FFEFE8;
+
+  /*superficies e bordas*/
+  --surface: #F6FAF7;
+  --surface-ontainer: #E8F3EC;
   --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --outline: #6B7280;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+  /*feedback/status*/
+  --sucess: #15803D; /*cor para mensagens positivas*/
+  --warning: #B45309; /*cor para alertas*/
+  --error: #BA1A1A; /*mensagem para erros ou falhas*/
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /*marca*/
+  --brand-green: #161341; 
+  --brand-green-soft: #DCFCE7;
+
+   /*gráficos*/
+  --chart-amber: #D97706;
+  --chart-plum: #7C3AED;
+  --chart-sky: #0284C7;
+  --chart-teal: #0D9488;
+
+ /*couple*/
+  --couple-accent: #c85A32;
+  --couple-tint: #FFF3EE;
+
+   /*variações de erro e contorno*/
+  --error-container: #FEE2E2;
+  --outline-variant: #E5E7EB;
+
+  /*níveis de superfície*/
+  --surface-container-high: #DCECE2;
+  --surface-container-low: #F0F7F2;
+  --surface-container-lowest: #FFFFFF;
+
+  /*FONTES*/
+/*título de destaque */
+.title-hero {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.75px;
+}
+
+/*ítulo primário*/
+.title-primary {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.3px;
+}
+
+/*título secundário*/
+.title-secondary {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+}
+
+/*subtítulo*/
+.subtitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+/*texto grande*/
+.text-large {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+/*texto padrão*/
+.text-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+/*etiqueta/botão grande*/
+.label-large {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+/*etiqueta média*/
+.label-medium {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+}
+
+/*etiqueta pequena*/
+.label-small {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.2px;
+}
+
+/*valores numéricos e códigos*/
+.text-mono {
+  font-family: 'Red Hat Mono', monospace;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 1.5px;
+}
+
+
 
   @media (max-width: 1024px) {
     font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
   }
 }
 
